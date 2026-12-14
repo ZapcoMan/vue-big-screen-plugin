@@ -1,19 +1,4 @@
-<p align="center">
-  <a
-      href="https://ai.goviewlink.com/saas/"
-      target="_blank"
-      style="
-        padding: 10px 20px;
-        display: inline-block;
-        border-radius: 10px;
-      ">
-    <img src="https://gitee.com/dromara/go-view/raw/master/readme/GoViewPro.png" alt="go-view" />
-  </a>
-</p>
 
-**通知：最新的低代码大屏系统GoView已开源，详见：[https://gitee.com/MTrun/go-view](https://gitee.com/MTrun/go-view)**
-
-![输入图片说明](https://gitee.com/MTrun/go-view/raw/master/readme/logo-t-y.png)
 
 ## 一、项目描述
 
@@ -30,12 +15,6 @@
 - 注意：dataV 暂不支持 Vue3 的数据更新，可以正常使用静态组件（边框等），如果动态数据修改的需求可以参考npm库 `bin-datav` 的源码进行更改。
 -  **好消息，dataV作者开放了 Vue3 版本，发布V1.0之后我会同步进行更新** 
 
-友情链接：
-
-1.  [Vue3 官方文档](https://composition-api.vuejs.org/zh/api.html#setup)
-2.  [DataV 官方文档](http://datav.jiaminghi.com/guide/)
-3.  [echarts 实例](https://echarts.apache.org/examples/zh/index.html)，[echarts API 文档](https://echarts.apache.org/zh/api.html#echarts)
-4.  [项目 gitee 地址（国内速度快）](https://gitee.com/MTrun/vue-big-screen-plugin)
 
 项目展示
 ![项目展示](https://images.gitee.com/uploads/images/2020/1208/183608_b893a510_4964818.gif "20201208_221020.gif")
@@ -166,8 +145,9 @@ setup() {
 
 这个项目是个人的作品，难免会有问题和 BUG，如果有问题请进行评论，我也会尽力去更新，自己也在前端学习的路上，欢迎交流，非常感谢！
 
-## 七、反馈
+友情链接：
 
-QQ群: 1032272034
-
-<img src="public/QQ3.png" width="200px"/>
+1.  [Vue3 官方文档](https://composition-api.vuejs.org/zh/api.html#setup)
+2.  [DataV 官方文档](http://datav.jiaminghi.com/guide/)
+3.  [echarts 实例](https://echarts.apache.org/examples/zh/index.html)，[echarts API 文档](https://echarts.apache.org/zh/api.html#echarts)
+4.  [项目 gitee 地址（国内速度快）](https://gitee.com/MTrun/vue-big-screen-plugin)
