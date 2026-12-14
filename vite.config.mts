@@ -17,16 +17,6 @@ export default defineConfig({
       }
     }
   },
-  optimizeDeps: {
-    include: [
-      '@jiaminghi/data-view',
-      '@jiaminghi/charts',
-      '@jiaminghi/c-render',
-      '@jiaminghi/transition',
-      '@jiaminghi/bezier-curve',
-      '@jiaminghi/color'
-    ]
-  },
   server: {
     port: 5173,
     host: true

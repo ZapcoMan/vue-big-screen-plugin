@@ -1,5 +1,0 @@
-publicHoistPattern:
-  - '@jiaminghi/*'
-
-patchedDependencies:
-  '@jiaminghi/data-view@2.10.0': patches/@jiaminghi__data-view@2.10.0.patch
