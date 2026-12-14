@@ -89,6 +89,7 @@
         </div>
       </div>
     </div>
+    <div class="version-tag">v{{ version }}</div>
   </div>
 </template>
 
@@ -103,7 +104,7 @@ import {
 import { formatTime } from '@/utils/index'
 import { WEEK } from '@/constant/index'
 import useDraw from '@/utils/useDraw'
-import { title, subtitle, moduleInfo } from '@/constant/index'
+import { title, subtitle, moduleInfo, version } from '@/constant/index'
 import CenterLeft1 from '../centerLeft1/index.vue'
 import CenterLeft2 from '../centerLeft2/index.vue'
 import Center from '../center/index.vue'
@@ -175,7 +176,8 @@ export default defineComponent({
       appRef,
       title,
       subtitle,
-      moduleInfo
+      moduleInfo,
+      version
     }
   }
 })
@@ -183,4 +185,15 @@ export default defineComponent({
 
 <style lang="scss" scoped>
 @use '@/assets/scss/index.scss';
+
+.version-tag {
+  position: absolute;
+  right: 24px;
+  bottom: 12px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: rgba(211, 214, 221, 0.55);
+  z-index: 10;
+  pointer-events: none;
+}
 </style>
