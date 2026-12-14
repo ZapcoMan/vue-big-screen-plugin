@@ -44,6 +44,8 @@
 | **状态** | vuex | ^4.0.0（已引入，暂未使用，store 为空） |
 | **样式** | Sass | ^1.69.0（Vite 使用 modern API） |
 
+> **构建工具说明**：本项目最初基于 Vue CLI（webpack 5）搭建，现已迁移到 Vite。迁移过程与逐项改动细节详见 [`docs/项目从VueCLI迁移到Vite.md`](docs/项目从VueCLI迁移到Vite.md)。
+
 ---
 
 ## 🚀 快速开始
